@@ -1,6 +1,6 @@
 "use client";
 
-import { useAppContext } from "@/app_name_placeholder/context/app-context";
+import { useAppContext } from "@/axis/context/app-context";
 import { useState, useEffect } from "react";
 
 export default function DarkModeToggleAnim({ use, displayOnly = false }) {

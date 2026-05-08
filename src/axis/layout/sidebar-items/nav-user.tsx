@@ -6,7 +6,7 @@ import {
 	UserCircleIcon,
 } from "lucide-react"
 
-import { UserAvatar } from "@/app_name_placeholder/components/user-avatar"
+import { UserAvatar } from "@/axis/components/user-avatar"
 import {
 	DropdownMenu,
 	DropdownMenuContent,
@@ -23,10 +23,10 @@ import {
 	useSidebar,
 } from "@/shadcn/components/ui/sidebar"
 
-import { useAuth } from "@/app_name_placeholder/context/auth-context";
+import { useAuth } from "@/axis/context/auth-context";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import { useAppContext } from "@/app_name_placeholder/context/app-context";
+import { useAppContext } from "@/axis/context/app-context";
 import LoadingSpinner from "@/global/ui/components/loading-spinner";
 
 

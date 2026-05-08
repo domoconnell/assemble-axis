@@ -3,8 +3,8 @@
 import * as React from "react"
 import { ScrollArea } from "@/shadcn/components/ui/scroll-area"
 
-import { NavGroup } from "@/app_name_placeholder/layout/sidebar-items/nav-group"
-import { NavUser } from "@/app_name_placeholder/layout/sidebar-items/nav-user"
+import { NavGroup } from "@/axis/layout/sidebar-items/nav-group"
+import { NavUser } from "@/axis/layout/sidebar-items/nav-user"
 import {
 	Sidebar,
 	SidebarContent,
@@ -15,7 +15,7 @@ import {
 	SidebarMenuItem,
 } from "@/shadcn/components/ui/sidebar"
 
-import mainMenuData from "@/app_name_placeholder/data/main-menu.json"
+import mainMenuData from "@/axis/data/main-menu.json"
 
 export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
 	return (
@@ -28,7 +28,7 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
 							className="data-[slot=sidebar-menu-button]:!p-1.5"
 						>
 							<span>
-								<span className="text-base font-semibold">app_name_placeholder</span>
+								<span className="text-base font-semibold">Axis</span>
 							</span>
 						</SidebarMenuButton>
 					</SidebarMenuItem>

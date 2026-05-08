@@ -2,20 +2,20 @@
 import LoadingSpinner from "@/global/ui/components/loading-spinner";
 import Show from "@/global/ui/components/show";
 import { motion, AnimatePresence } from "framer-motion";
-import { useAuth } from "@/app_name_placeholder/context/auth-context";
+import { useAuth } from "@/axis/context/auth-context";
 
-import { AppSidebar } from "@/app_name_placeholder/layout/sidebar"
-import { SiteHeader } from "@/app_name_placeholder/layout/site-header"
+import { AppSidebar } from "@/axis/layout/sidebar"
+import { SiteHeader } from "@/axis/layout/site-header"
 import {
 	SidebarInset,
 	SidebarProvider,
 } from "@/shadcn/components/ui/sidebar"
-import { useAppContext } from "@/app_name_placeholder/context/app-context";
+import { useAppContext } from "@/axis/context/app-context";
 
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { authClient } from "@/utils/auth/auth-client";
-import { TabProvider } from "@/app_name_placeholder/layout/site-header-items/tabs-provider";
+import { TabProvider } from "@/axis/layout/site-header-items/tabs-provider";
 
 export default function ApplicationLayout({children}) {
 	const { isHydratingProfile } = useAuth();

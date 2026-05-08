@@ -1,7 +1,7 @@
 "use client";
 import { throttle, debounce, get } from 'lodash';
 import { useEffect, useState, useCallback, useRef, useContext } from 'react';
-import { useAppContext } from "@/app_name_placeholder/context/app-context";
+import { useAppContext } from "@/axis/context/app-context";
 import Show from '@/global/ui/components/show';
 
 export const BrowserContextProvider = ({ children }) => {

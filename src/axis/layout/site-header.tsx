@@ -9,10 +9,10 @@ import { SidebarTrigger } from "@/shadcn/components/ui/sidebar"
 
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { byPrefixAndName } from "@awesome.me/kit-71c392801a/icons";
-import { useTab } from "@/app_name_placeholder/layout/site-header-items/tabs-provider";
+import { useTab } from "@/axis/layout/site-header-items/tabs-provider";
 
 
-import mainMenuData from "@/app_name_placeholder/data/main-menu.json"
+import mainMenuData from "@/axis/data/main-menu.json"
 
 type MenuLeaf = { title: string; url: string }
 type MenuItem = { title: string; url: string; icon?: string; items?: MenuLeaf[] }

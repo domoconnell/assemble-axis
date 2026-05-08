@@ -1,6 +1,6 @@
 "use client";
 import React, { useEffect, useState } from "react";
-import { useAuth } from "@/app_name_placeholder/context/auth-context";
+import { useAuth } from "@/axis/context/auth-context";
 import { Button } from "@/shadcn/components/ui/button";
 import { Input } from "@/shadcn/components/ui/input";
 import { Label } from "@/shadcn/components/ui/label";
@@ -8,7 +8,7 @@ import { Badge } from "@/shadcn/components/ui/badge";
 import { Separator } from "@/shadcn/components/ui/separator";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { byPrefixAndName } from "@awesome.me/kit-71c392801a/icons";
-import { UserAvatar } from "@/app_name_placeholder/components/user-avatar";
+import { UserAvatar } from "@/axis/components/user-avatar";
 
 function formatDate(date) {
     if (!date) return "—";

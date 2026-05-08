@@ -80,16 +80,16 @@ export const auth = betterAuth({
             },
         }),
         passkey({
-            rpID: isProd ? "app_name_placeholder.app" : "localhost",
-            rpName: "app_name_placeholder",
-            origin: isProd ? "https://app_name_placeholder.app" : "http://localhost:3000",
+            rpID: isProd ? "axis.app" : "localhost",
+            rpName: "Axis",
+            origin: isProd ? "https://axis.app" : "http://localhost:3000",
 
             authenticatorSelection: {
                 authenticatorAttachment: "platform",
                 userVerification: "preferred",
                 residentKey: "preferred",
             },
-            advanced: { webAuthnChallengeCookie: "app_name_placeholder-passkey" },
+            advanced: { webAuthnChallengeCookie: "axis-passkey" },
         }),
         bearer(),
     ],

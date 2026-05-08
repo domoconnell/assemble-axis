@@ -195,7 +195,7 @@ export default function LoginForm(className, ...props) {
             >
                 <FieldGroup>
                     <div className="flex flex-col items-center gap-1 text-center">
-                        <h1 className="text-2xl font-bold">Login to app_name_placeholder</h1>
+                        <h1 className="text-2xl font-bold">Login to Axis</h1>
                         <p className="text-muted-foreground text-sm text-balance">
                             Enter your email below to login to your account
                         </p>

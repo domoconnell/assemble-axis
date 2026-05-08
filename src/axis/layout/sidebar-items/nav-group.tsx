@@ -22,7 +22,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { byPrefixAndName } from "@awesome.me/kit-71c392801a/icons";
 import React from "react";
 import Link from "next/link";
-import { useAuth } from "@/app_name_placeholder/context/auth-context";
+import { useAuth } from "@/axis/context/auth-context";
 
 type NavSubItem = {
 	title: string

@@ -1,8 +1,8 @@
 "use client";
-import HeaderTabs from "@/app_name_placeholder/layout/site-header-items/tabs";
+import HeaderTabs from "@/axis/layout/site-header-items/tabs";
 import React, { useState } from "react";
-import MyAccount_Overview from "@/app_name_placeholder/app/app_sections/account/overview";
-import MyAccount_Authentication from "@/app_name_placeholder/app/app_sections/account/authentication";
+import MyAccount_Overview from "@/axis/app/app_sections/account/overview";
+import MyAccount_Authentication from "@/axis/app/app_sections/account/authentication";
 
 
 const tabs = [

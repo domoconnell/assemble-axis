@@ -1,7 +1,7 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import { AppContextProvider } from "../app_name_placeholder/context/app-context.jsx";
-import { BrowserContextProvider } from "../app_name_placeholder/context/browser-context";
+import { AppContextProvider } from "../axis/context/app-context.jsx";
+import { BrowserContextProvider } from "../axis/context/browser-context";
 
 const geistSans = Geist({
 	variable: "--font-geist-sans",
@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-	title: "app_name_placeholder",
-	description: "app_name_placeholder",
+	title: "Axis",
+	description: "Axis",
 };
 
 export default function RootLayout({ children }) {

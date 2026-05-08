@@ -1,8 +1,8 @@
 import { redirect } from "next/navigation";
 import { headers } from "next/headers";
 import { auth } from "@/utils/auth/auth.js";
-import { AuthProvider } from "@/app_name_placeholder/context/auth-context";
-import ApplicationLayout from "@/app_name_placeholder/layout/application_layout";
+import { AuthProvider } from "@/axis/context/auth-context";
+import ApplicationLayout from "@/axis/layout/application_layout";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";

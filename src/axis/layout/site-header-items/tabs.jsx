@@ -1,7 +1,7 @@
 "use client";
 import React from "react";
 
-import { useTab } from "@/app_name_placeholder/layout/site-header-items/tabs-provider";
+import { useTab } from "@/axis/layout/site-header-items/tabs-provider";
 import { Tabs, TabsList, TabsTrigger } from "@/shadcn/components/ui/tabs";
 import { useSearchParams, useRouter, usePathname } from "next/navigation";
 
